@@ -1,0 +1,12 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/homepage/page": "app/homepage/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/registrar/change-password/page": "app/registrar/change-password/page.js",
+  "/registrar/page": "app/registrar/page.js",
+  "/registrar/requests/page": "app/registrar/requests/page.js",
+  "/registrar/user-management/page": "app/registrar/user-management/page.js",
+  "/registrar/view_request/[trackingId]/page": "app/registrar/view_request/[trackingId]/page.js"
+}

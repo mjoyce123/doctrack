@@ -1,0 +1,12 @@
+[
+  {
+    "id": "c1e3a467-9d8d-4ac0-b838-1047a2e6168a",
+    "username": "test",
+    "fullName": "Juan Dela Cruz",
+    "firstName": "Juan",
+    "lastName": "Dela Cruz",
+    "office": "Office of CED",
+    "passwordHash": "asd1e12d12d12dwadasdasd1",
+    "role": "STAFF"
+  }
+]
